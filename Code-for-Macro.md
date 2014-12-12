@@ -31,11 +31,11 @@ However, some commands might be needed after getprosol. This is done via an addi
 
 resulting in this .mac
 
-   d16 0.0002
-   getprosol 1H 7 -2
-   pl27 -2
-   p27 7
-   --End of .mac
+    d16 0.0002
+    getprosol 1H 7 -2
+    pl27 -2
+    p27 7
+    --End of .mac
 
 ds
  
