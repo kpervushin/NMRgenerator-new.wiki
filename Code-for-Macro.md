@@ -11,10 +11,13 @@ in macro code:
     etc...  
 
 the output .mac contains xcpr in the first position 
+
     xcpr parmode 2D
     o2p 48.5
     pl1 -2
     etc...
+
+###getprosol
 
 
  
