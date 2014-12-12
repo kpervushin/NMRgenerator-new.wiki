@@ -1,0 +1,3 @@
+Quick information related to the individual experiments, e.g. PDFs, schemes, transfer of magnetization etc are stored in [NMRGenerator](https://sites.google.com/site/nmrgenerator/) site on sites.google. 
+
+This is linked to the email NMRGenerator@gmail.com with passwd: f79...
