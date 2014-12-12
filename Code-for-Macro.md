@@ -14,7 +14,7 @@ in macro code:
     ["xcpr"]="parmode 2D",
     etc...  
 
-the output .mac contains xcpr in the first position 
+the output .mac contains xcpr in the first position due to sorting of the output .mac
 
     xcpr parmode 2D
     o2p 48.5
@@ -22,6 +22,20 @@ the output .mac contains xcpr in the first position
     etc...
 
 ###getprosol
+getprosol is added as the last command in `exp_environment = { `list. 
+However, some commands might be needed after getprosol. This is done via an additional array 
 
+    exp_environment_afterGetprosol={
+    p27=spectrometer[now].calibration_pulse90_f1,
+    pl27=spectrometer[now].calibration_power_db_f1}
 
+resulting in this .mac
+
+   d16 0.0002
+   getprosol 1H 7 -2
+   pl27 -2
+   p27 7
+   --End of .mac
+
+ds
  
