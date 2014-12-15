@@ -24,8 +24,11 @@
 --Output:
 
 5
+
 Value 2
+
 R K
+
 
 Algorithm above shows how a script can create a persistent record object. It is uniquely
 identified by an ordinal number automatically assigned by CARA. A reference to this
