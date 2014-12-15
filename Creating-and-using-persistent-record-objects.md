@@ -23,11 +23,17 @@
 
 --Output:
 
-5
+Lua> [executing "tt"]  --in UBL.cata
 
-Value 2
+1
+
+String 2
 
 R K
+
+R K
+
+2013-10-1
 
 
 Algorithm above shows how a script can create a persistent record object. It is uniquely
