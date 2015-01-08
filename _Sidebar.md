@@ -2,4 +2,6 @@
 
 [BMRB](http://www.bmrb.wisc.edu/)
 
-[NG on sites.google](https://sites.google.com/site/nmrgenerator/)
+[NMRgenerator on sites.google](https://sites.google.com/site/nmrgenerator/)
+
+[NMR software](http://www.spincore.com/nmrinfo/software_s.shtml)
